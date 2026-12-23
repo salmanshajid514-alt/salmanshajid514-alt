@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Salman Hasan 👋
 
-<!--
-**salmanshajid514-alt/salmanshajid514-alt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CSE student at East West University, Bangladesh. I build websites and web apps.
 
-Here are some ideas to get you started:
+## What I can build
+- Business websites (HTML, CSS, JavaScript)
+- Booking systems with login, admin panel & payments (Python Flask + MySQL)
+- Dashboards for admin, employee and customer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## My projects
+- **DriveEasy** — Car rental booking website with customer, employee and admin panels (Flask + MySQL)
+- **my_finance** — Android finance app (Capacitor)
+
+## Tools I use
+Python · Flask · MySQL · HTML · CSS · JavaScript · Git & GitHub · VS Code
+
